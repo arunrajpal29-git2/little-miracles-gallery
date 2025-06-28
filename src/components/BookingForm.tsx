@@ -70,7 +70,7 @@ const BookingForm = () => {
           </p>
         </div>
 
-        <div className="bg-rose-50 rounded-3xl p-8 lg:p-12">
+        <div className="bg-amber-50 rounded-3xl p-8 lg:p-12">
           <form onSubmit={handleSubmit} className="space-y-6">
             <div className="grid md:grid-cols-2 gap-6">
               <div>
@@ -83,7 +83,7 @@ const BookingForm = () => {
                   value={formData.name}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200"
                   placeholder="Your full name"
                 />
               </div>
@@ -98,7 +98,7 @@ const BookingForm = () => {
                   value={formData.email}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200"
                   placeholder="your@email.com"
                 />
               </div>
@@ -115,7 +115,7 @@ const BookingForm = () => {
                   value={formData.phone}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200"
                   placeholder="+1 (555) 123-4567"
                 />
               </div>
@@ -130,7 +130,7 @@ const BookingForm = () => {
                   value={formData.sessionType}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200"
                 >
                   <option value="">Select session type</option>
                   {sessionTypes.map((type) => (
@@ -152,7 +152,7 @@ const BookingForm = () => {
                   value={formData.preferredDate}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200"
                 />
               </div>
 
@@ -166,7 +166,7 @@ const BookingForm = () => {
                   value={formData.preferredTime}
                   onChange={handleChange}
                   required
-                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
+                  className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200"
                 >
                   <option value="">Select time slot</option>
                   {timeSlots.map((time) => (
@@ -185,7 +185,7 @@ const BookingForm = () => {
                 name="childrenAges"
                 value={formData.childrenAges}
                 onChange={handleChange}
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200"
                 placeholder="e.g., 3 years old, 6 months, newborn"
               />
             </div>
@@ -199,7 +199,7 @@ const BookingForm = () => {
                 value={formData.specialRequests}
                 onChange={handleChange}
                 rows={4}
-                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200 resize-none"
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200 resize-none"
                 placeholder="Any special requests, themes, or important details I should know about..."
               />
             </div>
@@ -207,7 +207,7 @@ const BookingForm = () => {
             <div className="text-center">
               <button
                 type="submit"
-                className="bg-rose-600 text-white px-12 py-4 rounded-full hover:bg-rose-700 transition-colors duration-200 font-semibold text-lg flex items-center justify-center mx-auto"
+                className="bg-green-600 text-white px-12 py-4 rounded-full hover:bg-green-700 transition-colors duration-200 font-semibold text-lg flex items-center justify-center mx-auto"
               >
                 <Send className="w-5 h-5 mr-2" />
                 Submit Booking Request

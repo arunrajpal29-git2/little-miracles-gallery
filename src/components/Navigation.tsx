@@ -24,7 +24,7 @@ const Navigation = () => {
     <nav className="fixed top-0 w-full bg-white/95 backdrop-blur-sm shadow-sm z-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex justify-between items-center h-16">
-          <div className="text-2xl font-bold text-rose-600">Your Name</div>
+          <div className="text-2xl font-bold text-green-600">Your Name</div>
           
           {/* Desktop Menu */}
           <div className="hidden md:flex space-x-8">
@@ -32,7 +32,7 @@ const Navigation = () => {
               <button
                 key={item.label}
                 onClick={() => scrollToSection(item.href)}
-                className="text-gray-700 hover:text-rose-600 transition-colors duration-200"
+                className="text-gray-700 hover:text-green-600 transition-colors duration-200"
               >
                 {item.label}
               </button>
@@ -43,7 +43,7 @@ const Navigation = () => {
           <div className="md:hidden">
             <button
               onClick={() => setIsOpen(!isOpen)}
-              className="text-gray-700 hover:text-rose-600"
+              className="text-gray-700 hover:text-green-600"
             >
               {isOpen ? <X size={24} /> : <Menu size={24} />}
             </button>
@@ -58,7 +58,7 @@ const Navigation = () => {
                 <button
                   key={item.label}
                   onClick={() => scrollToSection(item.href)}
-                  className="block w-full text-left px-3 py-2 text-gray-700 hover:text-rose-600 hover:bg-rose-50 rounded-md transition-colors duration-200"
+                  className="block w-full text-left px-3 py-2 text-gray-700 hover:text-green-600 hover:bg-green-50 rounded-md transition-colors duration-200"
                 >
                   {item.label}
                 </button>

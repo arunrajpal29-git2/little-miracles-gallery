@@ -61,7 +61,7 @@ const Gallery = () => {
         </div>
 
         <div className="text-center mt-12">
-          <button className="bg-rose-600 text-white px-8 py-3 rounded-full hover:bg-rose-700 transition-colors duration-200 font-semibold">
+          <button className="bg-green-600 text-white px-8 py-3 rounded-full hover:bg-green-700 transition-colors duration-200 font-semibold">
             View Full Gallery
           </button>
         </div>

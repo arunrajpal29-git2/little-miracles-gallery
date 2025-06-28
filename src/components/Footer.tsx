@@ -44,22 +44,22 @@ const Footer = () => {
         <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
           {/* Company Info */}
           <div className="lg:col-span-1">
-            <h3 className="text-2xl font-bold text-rose-400 mb-4">Your Name</h3>
+            <h3 className="text-2xl font-bold text-green-400 mb-4">Your Name</h3>
             <p className="text-gray-300 mb-6">
               Professional photographer specializing in capturing beautiful moments with children and families.
             </p>
             
             <div className="space-y-3">
               <div className="flex items-center text-gray-300">
-                <Mail className="w-5 h-5 mr-3 text-rose-400" />
+                <Mail className="w-5 h-5 mr-3 text-green-400" />
                 <span>hello@yourname.com</span>
               </div>
               <div className="flex items-center text-gray-300">
-                <Phone className="w-5 h-5 mr-3 text-rose-400" />
+                <Phone className="w-5 h-5 mr-3 text-green-400" />
                 <span>+1 (555) 123-4567</span>
               </div>
               <div className="flex items-center text-gray-300">
-                <MapPin className="w-5 h-5 mr-3 text-rose-400" />
+                <MapPin className="w-5 h-5 mr-3 text-green-400" />
                 <span>Your City, State 12345</span>
               </div>
             </div>
@@ -73,7 +73,7 @@ const Footer = () => {
                 <li key={index}>
                   <button
                     onClick={() => scrollToSection(link.href)}
-                    className="text-gray-300 hover:text-rose-400 transition-colors duration-200"
+                    className="text-gray-300 hover:text-green-400 transition-colors duration-200"
                   >
                     {link.label}
                   </button>
@@ -110,11 +110,11 @@ const Footer = () => {
                   onChange={(e) => setEmail(e.target.value)}
                   placeholder="Enter your email"
                   required
-                  className="flex-1 px-4 py-3 rounded-l-xl bg-gray-800 border border-gray-700 text-white placeholder-gray-400 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
+                  className="flex-1 px-4 py-3 rounded-l-xl bg-gray-800 border border-gray-700 text-white placeholder-gray-400 focus:border-green-500 focus:ring-2 focus:ring-green-200 transition-colors duration-200"
                 />
                 <button
                   type="submit"
-                  className="bg-rose-600 hover:bg-rose-700 px-6 py-3 rounded-r-xl transition-colors duration-200"
+                  className="bg-green-600 hover:bg-green-700 px-6 py-3 rounded-r-xl transition-colors duration-200"
                 >
                   <Send className="w-5 h-5" />
                 </button>
@@ -127,7 +127,7 @@ const Footer = () => {
                   key={index}
                   href={social.href}
                   aria-label={social.label}
-                  className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-gray-300 hover:bg-rose-600 hover:text-white transition-colors duration-200"
+                  className="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center text-gray-300 hover:bg-green-600 hover:text-white transition-colors duration-200"
                 >
                   <social.icon size={18} />
                 </a>
@@ -142,10 +142,10 @@ const Footer = () => {
             © 2024 Your Name Photography. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
-            <a href="#" className="text-gray-400 hover:text-rose-400 transition-colors duration-200">
+            <a href="#" className="text-gray-400 hover:text-green-400 transition-colors duration-200">
               Privacy Policy
             </a>
-            <a href="#" className="text-gray-400 hover:text-rose-400 transition-colors duration-200">
+            <a href="#" className="text-gray-400 hover:text-green-400 transition-colors duration-200">
               Terms of Service
             </a>
           </div>
