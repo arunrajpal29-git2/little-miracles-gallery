@@ -12,6 +12,13 @@ const Hero = () => {
     IN: { label: "India", number: "+91 9167422006" },
     UK: { label: "UK", number: "+44 20 7946 0958" }, // replace with your UK number
   };
+
+  const scrollToSection = (sectionId: string) => {
+    const element = document.querySelector(sectionId);
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
   return (
     <section id="home" className="pt-16 bg-gradient-to-br from-rose-50 to-pink-50 min-h-screen flex items-center">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-12 sm:py-20">
@@ -27,10 +34,16 @@ const Hero = () => {
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
-              <button className="bg-rose-600 text-white px-6 sm:px-8 py-3 rounded-full hover:bg-rose-700 transition-colors duration-200 font-semibold">
+              <button 
+                onClick={() => scrollToSection("#portfolio")}
+                className="bg-rose-600 text-white px-6 sm:px-8 py-3 rounded-full hover:bg-rose-700 transition-colors duration-200 font-semibold"
+              >
                 View My Work
               </button>
-              <button className="border-2 border-rose-600 text-rose-600 px-6 sm:px-8 py-3 rounded-full hover:bg-rose-600 hover:text-white transition-colors duration-200 font-semibold">
+              <button 
+                onClick={() => scrollToSection("#booking")}
+                className="border-2 border-rose-600 text-rose-600 px-6 sm:px-8 py-3 rounded-full hover:bg-rose-600 hover:text-white transition-colors duration-200 font-semibold"
+              >
                 Book a Session
               </button>
             </div>

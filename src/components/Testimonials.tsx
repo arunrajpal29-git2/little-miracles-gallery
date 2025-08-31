@@ -5,44 +5,44 @@ const Testimonials = () => {
   const testimonials = [
     {
       name: "Sarah Johnson",
-      role: "Mother of two",
+      role: "Parent of two children",
       image: "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=100&h=100&fit=crop&crop=face",
-      text: "The photos are absolutely stunning! You captured my children's personalities perfectly. The session was fun and relaxed, and my kids actually enjoyed it!",
+      text: "Renu's tutoring approach is incredible! My daughter's confidence in math has soared, and she actually looks forward to their sessions. The personalized learning plans make all the difference.",
       rating: 5
     },
     {
       name: "Emma (Age 8)",
-      role: "Happy child",
+      role: "Student",
       image: "https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?w=100&h=100&fit=crop&crop=face",
-      text: "The photo lady was super nice and made me laugh a lot! I love my pictures and can't wait to show them to grandma!",
+      text: "I love learning with Renu! She makes everything fun and helps me understand things I used to find hard. I'm doing much better in school now!",
       rating: 5
     },
     {
       name: "Michael Rodriguez",
-      role: "Father of three",
+      role: "Parent of three",
       image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=100&h=100&fit=crop&crop=face",
-      text: "Professional, patient, and incredibly talented. Our family photos turned out better than we ever imagined. Highly recommend!",
+      text: "The parent coaching sessions have transformed how we support our children's learning at home. Renu's strategies are practical and effective - our family dynamic has improved significantly.",
       rating: 5
     },
     {
       name: "Lily (Age 6)",
-      role: "Little model",
+      role: "Young learner",
       image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=100&h=100&fit=crop&crop=face",
-      text: "I felt like a princess! The pictures are so pretty and mommy cried happy tears when she saw them.",
+      text: "Renu is the best! She helps me read better and makes learning exciting. I can't wait for our next session!",
       rating: 5
     },
     {
       name: "Jennifer Chen",
-      role: "New mother",
+      role: "Teacher",
       image: "https://images.unsplash.com/photo-1721322800607-8c38375eef04?w=100&h=100&fit=crop&crop=face",
-      text: "The newborn session was magical. So gentle with our baby and captured the most precious moments of our little one's first days.",
+      text: "Renu's teacher coaching has been invaluable. Her classroom management strategies and differentiation techniques have helped me better support my diverse learners. Highly recommend for fellow educators!",
       rating: 5
     },
     {
       name: "David Thompson",
-      role: "Proud dad",
+      role: "Parent",
       image: "https://images.unsplash.com/photo-1485833077593-4278bba3f11f?w=100&h=100&fit=crop&crop=face",
-      text: "Worth every penny! The maternity and newborn photos are treasures we'll keep forever. Thank you for your patience and expertise.",
+      text: "The mentoring program has been life-changing for my son. Renu doesn't just focus on academics - she builds confidence, study skills, and a love for learning. Worth every penny!",
       rating: 5
     }
   ];
@@ -53,7 +53,7 @@ const Testimonials = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900 mb-4">What Families Say</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Hear from the parents and children who have experienced our photography sessions
+            Hear from parents, students, and educators who have experienced our educational support services
           </p>
         </div>
 

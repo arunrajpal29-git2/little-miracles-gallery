@@ -1,6 +1,6 @@
 
 import { useState } from "react";
-import { Calendar, Clock, Camera, Send } from "lucide-react";
+import { Calendar, Clock, BookOpen, Send, Users, Heart, GraduationCap } from "lucide-react";
 import { useToast } from "@/hooks/use-toast";
 
 const BookingForm = () => {
@@ -9,19 +9,19 @@ const BookingForm = () => {
     name: "",
     email: "",
     phone: "",
-    sessionType: "",
+    serviceType: "",
     preferredDate: "",
     preferredTime: "",
-    childrenAges: "",
+    childAge: "",
+    learningGoals: "",
     specialRequests: ""
   });
 
-  const sessionTypes = [
-    "Family Portrait",
-    "Children Photography",
-    "Newborn Session",
-    "Maternity Session",
-    "Milestone Session"
+  const serviceTypes = [
+    "Tutoring",
+    "Mentoring", 
+    "Parent Coaching",
+    "Teacher Coaching"
   ];
 
   const timeSlots = [
@@ -29,7 +29,8 @@ const BookingForm = () => {
     "10:30 AM - 11:30 AM",
     "2:00 PM - 3:00 PM",
     "3:30 PM - 4:30 PM",
-    "5:00 PM - 6:00 PM"
+    "5:00 PM - 6:00 PM",
+    "6:30 PM - 7:30 PM"
   ];
 
   const handleSubmit = (e: React.FormEvent) => {
@@ -37,7 +38,7 @@ const BookingForm = () => {
     console.log("Booking form submitted:", formData);
     toast({
       title: "Booking Request Submitted!",
-      description: "We'll contact you within 24 hours to confirm your session.",
+      description: "We'll contact you within 24 hours to discuss your educational needs.",
     });
     
     // Reset form
@@ -45,10 +46,11 @@ const BookingForm = () => {
       name: "",
       email: "",
       phone: "",
-      sessionType: "",
+      serviceType: "",
       preferredDate: "",
       preferredTime: "",
-      childrenAges: "",
+      childAge: "",
+      learningGoals: "",
       specialRequests: ""
     });
   };
@@ -66,7 +68,7 @@ const BookingForm = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900 mb-4">Book Your Session</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Ready to create beautiful memories? Fill out the form below and I'll get back to you within 24 hours.
+            Ready to support your child's learning journey? Fill out the form below and I'll get back to you within 24 hours to discuss your educational needs.
           </p>
         </div>
 
@@ -116,24 +118,24 @@ const BookingForm = () => {
                   onChange={handleChange}
                   required
                   className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
-                  placeholder="+1 (555) 123-4567"
+                  placeholder="+91 9167422006"
                 />
               </div>
 
               <div>
                 <label className="block text-sm font-semibold text-gray-700 mb-2">
-                  <Camera className="inline w-4 h-4 mr-1" />
-                  Session Type *
+                  <BookOpen className="inline w-4 h-4 mr-1" />
+                  Service Type *
                 </label>
                 <select
-                  name="sessionType"
-                  value={formData.sessionType}
+                  name="serviceType"
+                  value={formData.serviceType}
                   onChange={handleChange}
                   required
                   className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
                 >
-                  <option value="">Select session type</option>
-                  {sessionTypes.map((type) => (
+                  <option value="">Select service type</option>
+                  {serviceTypes.map((type) => (
                     <option key={type} value={type}>{type}</option>
                   ))}
                 </select>
@@ -178,15 +180,29 @@ const BookingForm = () => {
 
             <div>
               <label className="block text-sm font-semibold text-gray-700 mb-2">
-                Children's Ages
+                Child's Age
               </label>
               <input
                 type="text"
-                name="childrenAges"
-                value={formData.childrenAges}
+                name="childAge"
+                value={formData.childAge}
                 onChange={handleChange}
                 className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200"
-                placeholder="e.g., 3 years old, 6 months, newborn"
+                placeholder="e.g., 7 years old, Grade 3, 11+ exam preparation"
+              />
+            </div>
+
+            <div>
+              <label className="block text-sm font-semibold text-gray-700 mb-2">
+                Learning Goals
+              </label>
+              <textarea
+                name="learningGoals"
+                value={formData.learningGoals}
+                onChange={handleChange}
+                rows={3}
+                className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200 resize-none"
+                placeholder="What are your child's learning goals? (e.g., improve reading, build confidence, prepare for exams, develop study skills...)"
               />
             </div>
 
@@ -198,9 +214,9 @@ const BookingForm = () => {
                 name="specialRequests"
                 value={formData.specialRequests}
                 onChange={handleChange}
-                rows={4}
+                rows={3}
                 className="w-full px-4 py-3 rounded-xl border border-gray-200 focus:border-rose-500 focus:ring-2 focus:ring-rose-200 transition-colors duration-200 resize-none"
-                placeholder="Any special requests, themes, or important details I should know about..."
+                placeholder="Any specific learning challenges, preferences, or important details I should know about..."
               />
             </div>
 
@@ -213,7 +229,7 @@ const BookingForm = () => {
                 Submit Booking Request
               </button>
               <p className="text-sm text-gray-600 mt-4">
-                We'll respond within 24 hours to confirm your session details.
+                We'll respond within 24 hours to discuss your educational needs and schedule your session.
               </p>
             </div>
           </form>

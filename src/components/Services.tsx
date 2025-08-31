@@ -67,6 +67,14 @@ const Services = () => {
     setIsModalOpen(true);
   };
 
+  const scrollToBooking = () => {
+    setIsModalOpen(false);
+    const element = document.querySelector("#booking");
+    if (element) {
+      element.scrollIntoView({ behavior: "smooth" });
+    }
+  };
+
   return (
     <section id="services" className="py-20 bg-gray-50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -81,7 +89,7 @@ const Services = () => {
           {services.map((service, index) => (
             <div
               key={index}
-              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 text-center group hover:-translate-y-1 transition-transform duration-300"
+              className="bg-white rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow duration-300 text-center group hover:-translate-y-1 transition-transform duration-300 flex flex-col h-full"
             >
               <div className="w-16 h-16 bg-rose-100 rounded-full flex items-center justify-center mx-auto mb-6 group-hover:bg-rose-600 transition-colors duration-300">
                 <service.icon className="w-8 h-8 text-rose-600 group-hover:text-white transition-colors duration-300" />
@@ -90,7 +98,7 @@ const Services = () => {
               <h3 className="text-xl font-semibold text-gray-900 mb-4">{service.title}</h3>
               <p className="text-gray-600 mb-6">{service.description}</p>
               
-              <div className="border-t border-gray-100 pt-6 flex flex-col items-center">
+              <div className="border-t border-gray-100 pt-6 flex flex-col items-center flex-grow">
                 <ul className="space-y-2 text-sm text-gray-600 w-fit mx-auto text-left">
                   {service.features.map((feature, featureIndex) => (
                     <li key={featureIndex} className="flex items-center">
@@ -146,7 +154,7 @@ const Services = () => {
               </div>
               
               <div className="pt-4 border-t border-gray-200">
-                <button className="w-full bg-rose-600 text-white py-3 rounded-full hover:bg-rose-700 transition-colors duration-200 font-semibold">
+                <button onClick={scrollToBooking} className="w-full bg-rose-600 text-white py-3 rounded-full hover:bg-rose-700 transition-colors duration-200 font-semibold">
                   Get Started
                 </button>
               </div>
