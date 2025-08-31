@@ -6,6 +6,7 @@ import { useToast } from "@/hooks/use-toast";
 const Footer = () => {
   const { toast } = useToast();
   const [email, setEmail] = useState("");
+  const [region, setRegion] = useState<"IN" | "UK">("IN");
 
   const handleNewsletterSubmit = (e: React.FormEvent) => {
     e.preventDefault();
@@ -15,6 +16,11 @@ const Footer = () => {
       description: "You'll receive our monthly photography tips and updates.",
     });
     setEmail("");
+  };
+
+  const phoneMap = {
+    IN: { label: "India", number: "+91 9167422006" },
+    UK: { label: "UK", number: "+44 20 7946 0958" }, // replace with your UK number
   };
 
   const socialLinks = [
@@ -44,7 +50,7 @@ const Footer = () => {
           <div className="lg:col-span-1">
             <h3 className="text-2xl font-bold text-rose-400 mb-4">Renu Poddar</h3>
             <p className="text-gray-300 mb-6">
-              Professional photographer specializing in capturing beautiful moments with children and families.
+              A distinguished global educator with 28 years of experience in primary education across six countries. 
             </p>
             
             <div className="space-y-3">
@@ -59,7 +65,21 @@ const Footer = () => {
               </div>
               <div className="flex items-center text-gray-300">
                 <Phone className="w-5 h-5 mr-3 text-rose-400" />
-                <span>+91 9167422006</span>
+                <a
+                  href={`tel:${phoneMap[region].number.replace(/\s+/g, '')}`}
+                  className="hover:text-rose-400 transition-colors duration-200"
+                >
+                  {phoneMap[region].number}
+                </a>
+                <select
+                  aria-label="Select phone region"
+                  value={region}
+                  onChange={(e) => setRegion(e.target.value as "IN" | "UK")}
+                  className="ml-3 bg-gray-800 border border-gray-700 text-white text-sm rounded-md px-2 py-1 focus:outline-none focus:ring-2 focus:ring-rose-500"
+                >
+                  <option value="IN">India</option>
+                  <option value="UK">UK</option>
+                </select>
               </div>
               <div className="flex items-center text-gray-300">
                 <MapPin className="w-5 h-5 mr-3 text-rose-400" />

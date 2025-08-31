@@ -1,29 +1,36 @@
+import { BookOpen, Users, Heart, GraduationCap, Award, Star } from "lucide-react";
 
 const Portfolio = () => {
   const portfolioItems = [
     {
-      title: "Family Portraits",
-      description: "Beautiful family moments captured with love and care",
-      image: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=600&h=400&fit=crop",
-      category: "Family"
+      title: "Student Success Stories",
+      description: "Transformative learning journeys and academic achievements",
+      // Replacing the broken image with a working Unsplash image
+      image: "https://images.unsplash.com/photo-1513258496099-48168024aec0?w=600&h=400&fit=crop",
+      // image: "https://images.unsplash.com/photo-1523240797355-5c7c2c7e3c8d?w=600&h=400&fit=crop",
+      category: "Achievement",
+      icon: Award
     },
     {
-      title: "Children Photography",
-      description: "Playful and natural shots of children being themselves",
-      image: "https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?w=600&h=400&fit=crop",
-      category: "Children"
+      title: "Teaching Excellence",
+      description: "Innovative classroom strategies and student engagement methods",
+      image: "https://images.unsplash.com/photo-1503676260728-1c00da094a0b?w=600&h=400&fit=crop",
+      category: "Education",
+      icon: GraduationCap
     },
     {
-      title: "Newborn Sessions",
-      description: "Gentle and tender moments with your newest family member",
-      image: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=600&h=400&fit=crop",
-      category: "Newborn"
+      title: "Parent Partnerships",
+      description: "Collaborative approaches to supporting children's learning at home",
+      image: "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?w=600&h=400&fit=crop",
+      category: "Support",
+      icon: Heart
     },
     {
-      title: "Maternity Photos",
-      description: "Celebrating the beautiful journey of motherhood",
-      image: "https://images.unsplash.com/photo-1721322800607-8c38375eef04?w=600&h=400&fit=crop",
-      category: "Maternity"
+      title: "Global Teaching Experience",
+      description: "Cross-cultural education insights from six countries",
+      image: "https://images.unsplash.com/photo-1541339907198-e08756dedf3f?w=600&h=400&fit=crop",
+      category: "International",
+      icon: Star
     }
   ];
 
@@ -33,7 +40,7 @@ const Portfolio = () => {
         <div className="text-center mb-16">
           <h2 className="text-4xl font-bold text-gray-900 mb-4">My Work</h2>
           <p className="text-xl text-gray-600 max-w-3xl mx-auto">
-            Every photo tells a story. Here are some of my favorite moments I've had the privilege to capture.
+            Dedicated to inspiring curiosity, creativity, and a lifelong love of learning in every child and family I work with.
           </p>
         </div>
 
@@ -51,7 +58,8 @@ const Portfolio = () => {
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-black/50 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300"></div>
                 <div className="absolute bottom-4 left-4 text-white opacity-0 group-hover:opacity-100 transition-opacity duration-300">
-                  <span className="bg-rose-600 px-3 py-1 rounded-full text-sm font-semibold">
+                  <span className="bg-rose-600 px-3 py-1 rounded-full text-sm font-semibold flex items-center gap-2">
+                    <item.icon size={16} />
                     {item.category}
                   </span>
                 </div>
