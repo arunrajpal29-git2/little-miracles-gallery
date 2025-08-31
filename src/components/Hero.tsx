@@ -3,9 +3,7 @@ import { Facebook, Instagram, Twitter, Linkedin, Mail, Phone } from "lucide-reac
 
 const Hero = () => {
   const socialLinks = [
-    { icon: Facebook, href: "#", label: "Facebook" },
     { icon: Instagram, href: "#", label: "Instagram" },
-    { icon: Twitter, href: "#", label: "Twitter" },
     { icon: Linkedin, href: "#", label: "LinkedIn" },
   ];
 
@@ -15,13 +13,13 @@ const Hero = () => {
         <div className="grid lg:grid-cols-2 gap-12 items-center">
           <div className="animate-fade-in">
             <h1 className="text-5xl lg:text-6xl font-bold text-gray-900 mb-6">
-              Hi, I'm <span className="text-rose-600">Your Name</span>
+              Hi, I'm <span className="text-rose-600">Renu Poddar</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Professional photographer specializing in capturing beautiful moments with children and families. 
+              Professional photographer specializing in capturing beautiful moments with children and families.
               With over 10 years of experience, I create timeless memories that you'll treasure forever.
             </p>
-            
+
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
               <button className="bg-rose-600 text-white px-8 py-3 rounded-full hover:bg-rose-700 transition-colors duration-200 font-semibold">
                 View My Work
@@ -34,11 +32,11 @@ const Hero = () => {
             <div className="flex items-center space-x-6 mb-8">
               <div className="flex items-center text-gray-600">
                 <Mail className="w-5 h-5 mr-2 text-rose-600" />
-                <span>hello@yourname.com</span>
+                <span>renupoddar1@gmail.com</span>
               </div>
               <div className="flex items-center text-gray-600">
                 <Phone className="w-5 h-5 mr-2 text-rose-600" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 9167422006</span>
               </div>
             </div>
 

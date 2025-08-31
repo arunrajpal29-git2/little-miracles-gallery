@@ -2,12 +2,12 @@
 const Gallery = () => {
   const galleryImages = [
     {
-      src: "https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?w=400&h=400&fit=crop",
-      alt: "Happy child portrait"
+      src: "https://images.unsplash.com/photo-1571260899304-425eee4c7efc?w=400&h=400&fit=crop",
+      alt: "Child in nature"
     },
     {
-      src: "https://images.unsplash.com/photo-1485833077593-4278bba3f11f?w=400&h=400&fit=crop",
-      alt: "Child in nature"
+      src: "https://images.unsplash.com/photo-1722628218920-15c192820095?w=400&h=400&fit=crop",
+      alt: "Happy child portrait"
     },
     {
       src: "https://images.unsplash.com/photo-1649972904349-6e44c42644a7?w=400&h=400&fit=crop",
@@ -17,22 +17,18 @@ const Gallery = () => {
       src: "https://images.unsplash.com/photo-1581091226825-a6a2a5aee158?w=400&h=400&fit=crop",
       alt: "Mother and child"
     },
-    {
-      src: "https://images.unsplash.com/photo-1488590528505-98d2b5aba04b?w=400&h=400&fit=crop",
-      alt: "Child studying"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1721322800607-8c38375eef04?w=400&h=400&fit=crop",
-      alt: "Family moment"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?w=400&h=400&fit=crop&q=80",
-      alt: "Playful child"
-    },
-    {
-      src: "https://images.unsplash.com/photo-1485833077593-4278bba3f11f?w=400&h=400&fit=crop&q=80",
-      alt: "Child adventure"
-    }
+    // {
+    //   src: "https://images.unsplash.com/photo-1721322800607-8c38375eef04?w=400&h=400&fit=crop",
+    //   alt: "Family moment"
+    // },
+    // {
+    //   src: "https://images.unsplash.com/photo-1535268647677-300dbf3d78d1?w=400&h=400&fit=crop&q=80",
+    //   alt: "Playful child"
+    // },
+    // {
+    //   src: "https://images.unsplash.com/photo-1485833077593-4278bba3f11f?w=400&h=400&fit=crop&q=80",
+    //   alt: "Child adventure"
+    // }
   ];
 
   return (
@@ -60,11 +56,11 @@ const Gallery = () => {
           ))}
         </div>
 
-        <div className="text-center mt-12">
+        {/* <div className="text-center mt-12">
           <button className="bg-rose-600 text-white px-8 py-3 rounded-full hover:bg-rose-700 transition-colors duration-200 font-semibold">
             View Full Gallery
           </button>
-        </div>
+        </div> */}
       </div>
     </section>
   );

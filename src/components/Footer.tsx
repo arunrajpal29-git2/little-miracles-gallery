@@ -44,7 +44,7 @@ const Footer = () => {
         <div className="grid lg:grid-cols-4 md:grid-cols-2 gap-8">
           {/* Company Info */}
           <div className="lg:col-span-1">
-            <h3 className="text-2xl font-bold text-rose-400 mb-4">Your Name</h3>
+            <h3 className="text-2xl font-bold text-rose-400 mb-4">Renu Poddar</h3>
             <p className="text-gray-300 mb-6">
               Professional photographer specializing in capturing beautiful moments with children and families.
             </p>
@@ -52,15 +52,15 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center text-gray-300">
                 <Mail className="w-5 h-5 mr-3 text-rose-400" />
-                <span>hello@yourname.com</span>
+                <span>renupoddar1@gmail.com</span>
               </div>
               <div className="flex items-center text-gray-300">
                 <Phone className="w-5 h-5 mr-3 text-rose-400" />
-                <span>+1 (555) 123-4567</span>
+                <span>+91 9167422006</span>
               </div>
               <div className="flex items-center text-gray-300">
                 <MapPin className="w-5 h-5 mr-3 text-rose-400" />
-                <span>Your City, State 12345</span>
+                <span>Gurgaon, Uttar Pradesh,  India</span>
               </div>
             </div>
           </div>
@@ -137,9 +137,9 @@ const Footer = () => {
         </div>
 
         {/* Bottom Bar */}
-        <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
+        {/* <div className="border-t border-gray-800 mt-12 pt-8 flex flex-col md:flex-row justify-between items-center">
           <p className="text-gray-400 text-center md:text-left">
-            © 2024 Your Name Photography. All rights reserved.
+            © 2024 Renu Poddar Photography. All rights reserved.
           </p>
           <div className="flex space-x-6 mt-4 md:mt-0">
             <a href="#" className="text-gray-400 hover:text-rose-400 transition-colors duration-200">
@@ -149,7 +149,7 @@ const Footer = () => {
               Terms of Service
             </a>
           </div>
-        </div>
+        </div> */}
       </div>
     </footer>
   );
