@@ -19,7 +19,7 @@ const Footer = () => {
 
   const socialLinks = [
     { icon: Instagram, href: "#", label: "Instagram" },
-    { icon: Linkedin, href: "#", label: "LinkedIn" },
+    { icon: Linkedin, href: "https://www.linkedin.com/in/renu-poddar-00702810a/", label: "LinkedIn" },
   ];
 
   const quickLinks = [
@@ -122,6 +122,7 @@ const Footer = () => {
             <div className="flex space-x-4">
               {socialLinks.map((social, index) => (
                 <a
+                  target="_blank"
                   key={index}
                   href={social.href}
                   aria-label={social.label}

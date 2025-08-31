@@ -1,5 +1,5 @@
 
-import { Camera, Heart, Users, Baby } from "lucide-react";
+import { BookOpen, Users, Heart, GraduationCap } from "lucide-react";
 import { useState } from "react";
 import { Dialog, DialogContent, DialogHeader, DialogTitle } from "./ui/dialog";
 
@@ -9,7 +9,7 @@ const Services = () => {
 
   const services = [
     {
-      icon: Users,
+      icon: BookOpen,
       title: "Tutoring",
       description: "I offer personalised tutoring designed to meet each child's unique learning needs. My focus areas include:",
       features: ["Structured home learning lessons", "Exam prep with confidence building", "Maths and English tutoring", "Personalised learning plans"],
@@ -22,7 +22,7 @@ const Services = () => {
       ]
     },
     {
-      icon: Baby,
+      icon: Users,
       title: "Mentoring",
       description: "Supporting children's academic and personal development through guidance and encouragement.",
       features: ["Goal setting and tracking", "Study skills development", "Confidence building", "Progress monitoring"],
@@ -48,7 +48,7 @@ const Services = () => {
       ]
     },
     {
-      icon: Camera,
+      icon: GraduationCap,
       title: "Coaching for teachers",
       description: "Professional development and classroom strategies for educators working with diverse learners.",
       features: ["Differentiation techniques", "Assessment strategies", "Classroom management", "Student engagement"],
