@@ -50,7 +50,12 @@ const Footer = () => {
             <div className="space-y-3">
               <div className="flex items-center text-gray-300">
                 <Mail className="w-5 h-5 mr-3 text-rose-400" />
-                <span>renupoddar1@gmail.com</span>
+                <a
+                  href="mailto:renupoddar1@gmail.com"
+                  className="hover:text-rose-400 transition-colors duration-200"
+                >
+                  renupoddar1@gmail.com
+                </a>
               </div>
               <div className="flex items-center text-gray-300">
                 <Phone className="w-5 h-5 mr-3 text-rose-400" />

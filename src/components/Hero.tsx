@@ -21,8 +21,9 @@ const Hero = () => {
               Hi, I'm <span className="text-rose-600">Renu Poddar</span>
             </h1>
             <p className="text-xl text-gray-600 mb-8 leading-relaxed">
-              Professional photographer specializing in capturing beautiful moments with children and families.
-              With over 10 years of experience, I create timeless memories that you'll treasure forever.
+              A distinguished global educator with 28 years of experience in primary education across six countries. 
+              I've taught in the US, UK, China, Singapore, Thailand, and India, bringing diverse perspectives and proven 
+              strategies to help children thrive academically and personally.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 mb-8">
@@ -37,7 +38,12 @@ const Hero = () => {
             <div className="flex items-center space-x-6 mb-8">
               <div className="flex items-center text-gray-600">
                 <Mail className="w-5 h-5 mr-2 text-rose-600" />
-                <span>renupoddar1@gmail.com</span>
+                <a
+                  href="mailto:renupoddar1@gmail.com"
+                  className="underline underline-offset-2 hover:text-rose-600 transition-colors duration-200"
+                >
+                  renupoddar1@gmail.com
+                </a>
               </div>
               <div className="flex items-center text-gray-600">
                 <Phone className="w-5 h-5 mr-2 text-rose-600" />
