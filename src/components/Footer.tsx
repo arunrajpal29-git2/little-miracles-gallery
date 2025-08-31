@@ -60,7 +60,7 @@ const Footer = () => {
               </div>
               <div className="flex items-center text-gray-300">
                 <MapPin className="w-5 h-5 mr-3 text-rose-400" />
-                <span>Gurgaon, Uttar Pradesh,  India</span>
+                <span>Gurgaon, Haryana, India</span>
               </div>
             </div>
           </div>
