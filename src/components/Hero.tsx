@@ -1,12 +1,17 @@
 
-import { Facebook, Instagram, Twitter, Linkedin, Mail, Phone } from "lucide-react";
-
+import { useState } from "react";
+import { Instagram, Linkedin, Mail, Phone } from "lucide-react";
 const Hero = () => {
   const socialLinks = [
     { icon: Instagram, href: "#", label: "Instagram" },
     { icon: Linkedin, href: "#", label: "LinkedIn" },
   ];
 
+  const [region, setRegion] = useState<"IN" | "UK">("IN");
+  const phoneMap = {
+    IN: { label: "India", number: "+91 9167422006" },
+    UK: { label: "UK", number: "+44 20 7946 0958" }, // replace with your UK number
+  };
   return (
     <section id="home" className="pt-16 bg-gradient-to-br from-rose-50 to-pink-50 min-h-screen flex items-center">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-20">
@@ -36,7 +41,21 @@ const Hero = () => {
               </div>
               <div className="flex items-center text-gray-600">
                 <Phone className="w-5 h-5 mr-2 text-rose-600" />
-                <span>+91 9167422006</span>
+                <a
+                  href={`tel:${phoneMap[region].number.replace(/\s+/g, '')}`}
+                  className="underline underline-offset-2"
+                >
+                  {phoneMap[region].number}
+                </a>
+                <select
+                  aria-label="Select phone region"
+                  value={region}
+                  onChange={(e) => setRegion(e.target.value as "IN" | "UK")}
+                  className="ml-3 bg-white border border-gray-200 text-sm rounded-md px-2 py-1 focus:outline-none focus:ring-2 focus:ring-rose-500"
+                >
+                  <option value="IN">India</option>
+                  <option value="UK">UK</option>
+                </select>
               </div>
             </div>
 

@@ -5,31 +5,27 @@ const Services = () => {
   const services = [
     {
       icon: Users,
-      title: "Family Portraits",
-      description: "Beautiful family sessions that capture your unique bond and create lasting memories.",
-      price: "Starting at $299",
-      features: ["60-minute session", "20+ edited photos", "Online gallery", "Print release"]
+      title: "Tutoring",
+      description: "I offer personalised tutoring designed to meet each child's unique learning needs. My focus areas include:",
+      features: ["Structured home learning lessons", "Exam prep with confidence building", "Maths and English tutoring", "Personalised learning plans"]
     },
     {
       icon: Baby,
-      title: "Newborn Photography",
-      description: "Gentle and safe newborn sessions in the comfort of your home or my studio.",
-      price: "Starting at $399",
-      features: ["2-hour session", "30+ edited photos", "Props included", "Safety certified"]
+      title: "Mentoring",
+      description: "Supporting children's academic and personal development through guidance and encouragement.",
+      features: ["Goal setting and tracking", "Study skills development", "Confidence building", "Progress monitoring"]
     },
     {
       icon: Heart,
-      title: "Maternity Sessions",
-      description: "Celebrate your pregnancy journey with beautiful maternity portraits.",
-      price: "Starting at $249",
-      features: ["45-minute session", "15+ edited photos", "Wardrobe consultation", "Partner included"]
+      title: "Coaching for parents",
+      description: "Empowering parents with strategies to support their child's learning journey at home.",
+      features: ["Learning environment setup", "Homework support strategies", "Communication techniques", "Routine establishment"]
     },
     {
       icon: Camera,
-      title: "Children Photography",
-      description: "Fun and playful sessions that capture your child's personality and spirit.",
-      price: "Starting at $199",
-      features: ["45-minute session", "20+ edited photos", "Outdoor or indoor", "Multiple outfits"]
+      title: "Coaching for teachers",
+      description: "Professional development and classroom strategies for educators working with diverse learners.",
+      features: ["Differentiation techniques", "Assessment strategies", "Classroom management", "Student engagement"]
     }
   ];
 
@@ -56,11 +52,11 @@ const Services = () => {
               <h3 className="text-xl font-semibold text-gray-900 mb-4">{service.title}</h3>
               <p className="text-gray-600 mb-6">{service.description}</p>
               
-              <div className="border-t border-gray-100 pt-6">
-                <div className="text-2xl font-bold text-rose-600 mb-4">{service.price}</div>
-                <ul className="space-y-2 text-sm text-gray-600">
+              <div className="border-t border-gray-100 pt-6 flex flex-col items-center">
+                {/* <div className="text-2xl font-bold text-rose-600 mb-4">{service.price}</div> */}
+                <ul className="space-y-2 text-sm text-gray-600 w-fit mx-auto text-left">
                   {service.features.map((feature, featureIndex) => (
-                    <li key={featureIndex} className="flex items-center justify-center">
+                    <li key={featureIndex} className="flex items-center">
                       <span className="w-2 h-2 bg-rose-600 rounded-full mr-2"></span>
                       {feature}
                     </li>
